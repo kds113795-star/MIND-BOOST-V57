@@ -3,14 +3,14 @@ import math
 import subprocess
 import sys
 
-MIN_DURATION = 65.0
+MIN_DURATION = 60.0
 MAX_DURATION = 70.0
 TARGET_DURATION = 67.5
 
 def check_duration(d):
     if not math.isfinite(d) or d <= 0:
         raise ValueError("Duree invalide")
-    if d < MIN_DURATION:
+    if d <= MIN_DURATION:
         return "DUREE_TROP_COURTE"
     if d > MAX_DURATION:
         return "DUREE_TROP_LONGUE"
@@ -31,7 +31,10 @@ def audio_duration(path):
 if __name__ == "__main__":
     tests = [
         (57.37, "DUREE_TROP_COURTE"),
-        (64.99, "DUREE_TROP_COURTE"),
+        (60.0, "DUREE_TROP_COURTE"),
+        (60.01, "DUREE_OK"),
+        (61.0, "DUREE_OK"),
+        (64.99, "DUREE_OK"),
         (65, "DUREE_OK"),
         (67.5, "DUREE_OK"),
         (70, "DUREE_OK"),
@@ -40,7 +43,7 @@ if __name__ == "__main__":
     for d, expected in tests:
         assert check_duration(d) == expected
         print("TEST_OK", d, expected)
-    print("SMART_DURATION_6_TESTS_OK")
+    print("SMART_DURATION_9_TESTS_OK")
     d = audio_duration(sys.argv[1])
     print("DUREE_VOIX", round(d, 2))
     print(check_duration(d))
