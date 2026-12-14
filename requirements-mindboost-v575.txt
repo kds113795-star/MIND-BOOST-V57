@@ -1,0 +1,2 @@
+Pillow==13.0.0
+faster-whisper==1.2.1
