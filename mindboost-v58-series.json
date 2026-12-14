@@ -1,0 +1,182 @@
+[
+  {
+    "id": "objets_impossibles",
+    "account": "decouverte",
+    "name": "Les objets impossibles",
+    "niche": "Fiction IA",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": true
+  },
+  {
+    "id": "univers",
+    "account": "decouverte",
+    "name": "Les secrets de l'univers",
+    "niche": "Astronomie",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "incroyable",
+    "account": "decouverte",
+    "name": "Incroyable mais vrai",
+    "niche": "Nature",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "mysteres_science",
+    "account": "decouverte",
+    "name": "Les mystères de la science",
+    "niche": "Sciences",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "inventions",
+    "account": "decouverte",
+    "name": "Les inventions extraordinaires",
+    "niche": "Inventions",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "bricolage",
+    "account": "pratique",
+    "name": "Bricolage intelligent",
+    "niche": "Bricolage",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "astuces",
+    "account": "pratique",
+    "name": "Les astuces indispensables",
+    "niche": "Astuces",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "auto",
+    "account": "pratique",
+    "name": "Les secrets de l'automobile",
+    "niche": "Automobile moderne",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "numerique",
+    "account": "pratique",
+    "name": "Les pièges numériques",
+    "niche": "Cybersecurite preventive",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "tech",
+    "account": "pratique",
+    "name": "Comprendre la technologie",
+    "niche": "Technologie",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "savants",
+    "account": "islam",
+    "name": "Les grands savants",
+    "niche": "Savants",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "civilisation",
+    "account": "islam",
+    "name": "Histoire de la civilisation islamique",
+    "niche": "Histoire islamique",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "valeurs",
+    "account": "islam",
+    "name": "Les valeurs du quotidien",
+    "niche": "Valeurs",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "patrimoine",
+    "account": "islam",
+    "name": "Patrimoine islamique",
+    "niche": "Patrimoine",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "connaissances",
+    "account": "islam",
+    "name": "Questions et connaissances",
+    "niche": "Connaissances religieuses",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "english",
+    "account": "education",
+    "name": "MIND BOOST ENGLISH",
+    "niche": "Anglais",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "maths",
+    "account": "education",
+    "name": "Les maths en 65 secondes",
+    "niche": "Mathematiques",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "experiences",
+    "account": "education",
+    "name": "Les expériences scientifiques",
+    "niche": "Experiences scientifiques",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "quiz",
+    "account": "education",
+    "name": "Quiz de connaissances",
+    "niche": "Quiz",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  },
+  {
+    "id": "comprendre",
+    "account": "education",
+    "name": "Comprendre facilement",
+    "niche": "Culture generale",
+    "target_seconds": 65,
+    "active": true,
+    "fiction": false
+  }
+]

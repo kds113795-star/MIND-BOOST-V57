@@ -1,0 +1,30 @@
+{
+  "version": "58.0",
+  "publication": "manual",
+  "accounts": [
+    {
+      "id": "decouverte",
+      "name": "MIND BOOST Découverte"
+    },
+    {
+      "id": "pratique",
+      "name": "MIND BOOST Pratique"
+    },
+    {
+      "id": "islam",
+      "name": "MIND BOOST Islam"
+    },
+    {
+      "id": "education",
+      "name": "MIND BOOST Éducation"
+    }
+  ],
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "target_seconds": 65,
+    "min_exclusive_seconds": 60,
+    "max_subtitle_lines": 2
+  }
+}

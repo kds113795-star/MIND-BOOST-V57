@@ -1,0 +1,394 @@
+{
+  "version": "58.0",
+  "global_anti_duplicate": true,
+  "allowed_statuses": [
+    "idee",
+    "pack_prepare",
+    "montage_annonce",
+    "publication_confirmee",
+    "a_verifier"
+  ],
+  "topics": [
+    {
+      "id": "kola",
+      "title": "Le trou de Kola",
+      "aliases": [
+        "Le secret du trou de Kola",
+        "Le forage de Kola"
+      ],
+      "status": "a_verifier",
+      "blocked": true
+    },
+    {
+      "id": "collisions_pi",
+      "title": "Les collisions liees a Pi",
+      "aliases": [
+        "Les collisions et Pi",
+        "Calculer Pi avec des collisions"
+      ],
+      "status": "a_verifier",
+      "blocked": true
+    },
+    {
+      "id": "billes_cage",
+      "title": "Deux billes dans une cage",
+      "aliases": [
+        "Deux billes dans une boite"
+      ],
+      "status": "a_verifier",
+      "blocked": true
+    },
+    {
+      "id": "spirale",
+      "title": "La bille quitte la spirale",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "nuage",
+      "title": "Le poids d'un nuage",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "deux_soleils",
+      "title": "Une planete avec deux soleils",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "feutre",
+      "title": "Le feutre et le papier",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "aerogel",
+      "title": "Aerogel, le solide qui ressemble a de la fumee",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "saut",
+      "title": "Si huit milliards de personnes sautaient",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "front",
+      "title": "Le front et l'intelligence",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "trois_experiences",
+      "title": "Trois experiences scientifiques",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "argile",
+      "title": "L'argile et l'eau",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "boites",
+      "title": "La machine a plier des boites",
+      "aliases": [],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "refraction",
+      "title": "Le crayon casse dans l'eau",
+      "aliases": [],
+      "status": "pack_prepare",
+      "blocked": false
+    },
+    {
+      "id": "goutte",
+      "title": "Le monde invisible dans une goutte d'eau",
+      "aliases": [],
+      "status": "pack_prepare",
+      "blocked": false
+    },
+    {
+      "id": "lune_rotation",
+      "title": "La rotation synchrone de la Lune",
+      "aliases": [],
+      "status": "pack_prepare",
+      "blocked": false
+    },
+    {
+      "id": "diamant",
+      "title": "Un diamant fabrique a partir de cheveux",
+      "aliases": [],
+      "status": "pack_prepare",
+      "blocked": false
+    },
+    {
+      "id": "graphene",
+      "title": "Le graphene et le ruban adhesif",
+      "aliases": [],
+      "status": "pack_prepare",
+      "blocked": false
+    },
+    {
+      "id": "musique_ia",
+      "title": "Une IA invente un genre musical",
+      "aliases": [],
+      "status": "pack_prepare",
+      "blocked": false
+    },
+    {
+      "id": "stroop",
+      "title": "L'effet Stroop",
+      "aliases": [],
+      "status": "montage_annonce",
+      "blocked": true
+    },
+    {
+      "id": "starship",
+      "title": "Starship attrape par une tour",
+      "aliases": [],
+      "status": "montage_annonce",
+      "blocked": true
+    },
+    {
+      "id": "imposteur",
+      "title": "Le phenomene de l'imposteur",
+      "aliases": [],
+      "status": "montage_annonce",
+      "blocked": true
+    },
+    {
+      "id": "faux_qr",
+      "title": "Le faux QR code",
+      "aliases": [],
+      "status": "montage_annonce",
+      "blocked": true
+    },
+    {
+      "id": "allumettes",
+      "title": "L'enigme des allumettes",
+      "aliases": [],
+      "status": "montage_annonce",
+      "blocked": true
+    },
+    {
+      "id": "nombre_manquant",
+      "title": "Trouve le nombre manquant",
+      "aliases": [],
+      "status": "montage_annonce",
+      "blocked": true
+    },
+    {
+      "id": "infrarouge",
+      "title": "L'infrarouge des telecommandes",
+      "aliases": [
+        "Voir la lumiere infrarouge"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "plume_marteau",
+      "title": "La plume et le marteau sur la Lune",
+      "aliases": [
+        "La chute des objets sur la Lune"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "arc_circulaire",
+      "title": "L'arc-en-ciel circulaire",
+      "aliases": [
+        "Un arc-en-ciel en cercle"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "lune_horizon",
+      "title": "La Lune a l'horizon",
+      "aliases": [
+        "L'illusion lunaire"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "gps_einstein",
+      "title": "Le GPS et Einstein",
+      "aliases": [
+        "La relativite dans le GPS"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "trainees_avions",
+      "title": "Les trainees des avions",
+      "aliases": [
+        "Les trainees de condensation"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "montre_auto",
+      "title": "La montre automatique",
+      "aliases": [
+        "Fonctionnement d'une montre mecanique automatique"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "saturne_hexagone",
+      "title": "L'hexagone de Saturne",
+      "aliases": [
+        "Le vortex hexagonal de Saturne"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "ombres_colorees",
+      "title": "Les ombres colorees",
+      "aliases": [
+        "Pourquoi les ombres ont des couleurs"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "empreintes_lune",
+      "title": "Les empreintes lunaires",
+      "aliases": [
+        "Les traces de pas sur la Lune"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "dunes_chantantes",
+      "title": "Les dunes chantantes",
+      "aliases": [
+        "Le sable qui chante"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "mer_carree",
+      "title": "La mer carree",
+      "aliases": [
+        "Les vagues carrees"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "hd189733b",
+      "title": "La planete HD 189733 b",
+      "aliases": [
+        "La planete HD189733b"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "metal_memoire",
+      "title": "Le metal a memoire de forme",
+      "aliases": [
+        "Les alliages a memoire de forme"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "laser_rebonds",
+      "title": "Le laser aux mille rebonds",
+      "aliases": [
+        "Un laser qui rebondit 1000 fois"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "embouteillage",
+      "title": "L'embouteillage fantome",
+      "aliases": [
+        "Les bouchons sans obstacle"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "chladni",
+      "title": "Le son et le sable",
+      "aliases": [
+        "Les figures de Chladni"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "surfusion",
+      "title": "L'eau en surfusion",
+      "aliases": [
+        "La congelation instantanee de l'eau"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "wifi_public",
+      "title": "Les risques du Wi-Fi public",
+      "aliases": [
+        "Wi-Fi public et VPN"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "or_cosmique",
+      "title": "La collision cosmique qui fabrique de l'or",
+      "aliases": [
+        "Les collisions d'etoiles a neutrons et l'or"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "arbre_pilons",
+      "title": "L'arbre a pilons",
+      "aliases": [
+        "L'arbre magique a pilons de poulet"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    },
+    {
+      "id": "point_aveugle",
+      "title": "Le point aveugle de l'oeil",
+      "aliases": [
+        "La tache aveugle de la vision"
+      ],
+      "status": "a_verifier",
+      "blocked": false
+    }
+  ]
+}

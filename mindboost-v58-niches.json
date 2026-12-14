@@ -1,0 +1,45 @@
+{
+  "decouverte": [
+    "Sciences",
+    "Astronomie",
+    "Animaux",
+    "Nature",
+    "Psychologie",
+    "Mysteres",
+    "Inventions",
+    "Histoire",
+    "Sport insolite",
+    "Fiction IA"
+  ],
+  "pratique": [
+    "Bricolage",
+    "Systeme D",
+    "Astuces",
+    "Automobile ancienne",
+    "Automobile moderne",
+    "Technologie",
+    "Cybersecurite preventive",
+    "Cuisine",
+    "Vie quotidienne"
+  ],
+  "islam": [
+    "Histoire islamique",
+    "Culture",
+    "Savants",
+    "Patrimoine",
+    "Valeurs",
+    "Traditions",
+    "Connaissances religieuses"
+  ],
+  "education": [
+    "Anglais",
+    "Mathematiques",
+    "Physique",
+    "Chimie",
+    "Biologie",
+    "Experiences scientifiques",
+    "Culture generale",
+    "Quiz",
+    "Education a la sante"
+  ]
+}
