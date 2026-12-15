@@ -1,0 +1,43 @@
+{
+  "version": "58.0",
+  "timezone": "Europe/Paris",
+  "max_daily_videos": 12,
+  "pilot_daily_videos": 4,
+  "monthly_budget_cents": 15000,
+  "currency": "EUR",
+  "publication": "manual",
+  "automatic_payment": false,
+  "require_cost_estimate": true,
+  "require_budget_check": true,
+  "require_human_approval": true,
+  "anti_duplicate_check": true,
+  "niche_rotation": true,
+  "series_rotation": true,
+  "episode_numbering": true,
+  "accounts": [
+    {
+      "id": "decouverte",
+      "max_daily_videos": 3,
+      "pilot_daily_videos": 1,
+      "active": true
+    },
+    {
+      "id": "pratique",
+      "max_daily_videos": 3,
+      "pilot_daily_videos": 1,
+      "active": true
+    },
+    {
+      "id": "islam",
+      "max_daily_videos": 3,
+      "pilot_daily_videos": 1,
+      "active": true
+    },
+    {
+      "id": "education",
+      "max_daily_videos": 3,
+      "pilot_daily_videos": 1,
+      "active": true
+    }
+  ]
+}
